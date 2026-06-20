@@ -1,4 +1,5 @@
 ﻿using System.ComponentModel;
+using System.Security.Cryptography.X509Certificates;
 
 namespace Practice4.Task3
 {
@@ -62,6 +63,17 @@ namespace Practice4.Task3
                 }
 
             }
+
+          Console.WriteLine("");
+          IFlyable[] Flyed = new IFlyable[2];
+          Flyed[0] = new Parrot("Кеша", 3, "Зелёный");
+          Flyed[1] = new Eagle();
+          Console.WriteLine("Птицы начинают полёт");
+
+          foreach( IFlyable Fly in Flyed)
+          {
+             Fly.Fly();
+          }
         }
     }
 }
